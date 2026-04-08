@@ -3,7 +3,6 @@
 🚀 FullStack Developer | ReactJS | NextJS | Spring Boot | NodeJS  
 
 ---
-
 ## 🧑‍💻 About Me
 
 I am a passionate **FullStack Developer** with experience in building modern web applications using technologies like **ReactJS, NextJS, TailwindCSS, and Java Spring Boot / NodeJS (Express)**.
@@ -36,21 +35,6 @@ I am a passionate **FullStack Developer** with experience in building modern web
 - TypeScript (Basic)
 - Git & Version Control
 - API Integration
-
-### 🌍 Languages
-- English: Basic reading & speaking
-
----
-
-## 🎯 Career Objective
-
-I aim to become a skilled FullStack Developer by continuously learning modern technologies and improving my problem-solving abilities.  
-
-I am looking forward to working in a professional environment where I can:
-- Contribute to real-world projects
-- Learn from experienced developers
-- Grow both technically and professionally
-
 ---
 
 ⭐ *Thanks for visiting my profile!*
